@@ -1,0 +1,5 @@
+# Config for redacting personal info
+JohnDoe [NAME_REDACTED]
+secretpassword [PASSWORD]
+example.com [DOMAIN]
+PII sensitive_data

@@ -1,0 +1,9 @@
+Hello, my name is [NAME_REDACTED].
+
+Did I mention my name is jondoe? [NAME_REDACTED]. 
+
+My secretpasword is *****
+
+My favorite website is [DOMAIN]
+
+Here's some sensitive_data!
